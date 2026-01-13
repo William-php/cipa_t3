@@ -11,6 +11,12 @@ switch ($url) {
     case "/code/cipa-t3/usuario/cadastro":
         $usuarioController->inserirUsuario($requisicao);
         break;
+    case "/code/cipa-t3/usuario/lista":
+        $usuarioController->listarTodosUsuario($requisicao);
+        break;
+    case "/code/cipa-t3/usuario/edita":        
+        $usuarioController->atualizarUsuario($requisicao);
+        break;
     default:
         break;
 }

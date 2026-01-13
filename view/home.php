@@ -8,5 +8,6 @@
 <body>
     <h1>Bem vindo</h1>
     <a href="/code/cipa-t3/usuario/cadastro">Cadastro Usuario</a>
+    <a href="/code/cipa-t3/usuario/lista">Lista Usuario</a>
 </body>
 </html>

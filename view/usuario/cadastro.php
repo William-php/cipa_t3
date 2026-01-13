@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -8,7 +9,7 @@
 
     <h1>Cadastro de Novo Usuário</h1>
 
-    <form action="processa_cadastro.php" method="POST">
+    <form action="/code/cipa-t3/usuario/cadastro" method="POST">
         
         <label for="nome_usuario">Nome:</label><br>
         <input type="text" id="nome_usuario" name="nome_usuario" required><br><br>
@@ -46,6 +47,6 @@
         <button type="submit">Cadastrar Usuário</button>
 
     </form>
-
+    
 </body>
 </html>

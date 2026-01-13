@@ -2,7 +2,7 @@
     class Conexao {        
         public static function pegarConexao() {
             try {
-                $dsn = "mysql:host=127.0.0.1;dbname=epi_t3";
+                $dsn = "mysql:host=127.0.0.1;dbname=cipa_t3";
                 $user = "will";
                 $password = "12345678";
                 $pdo = new PDO(
@@ -17,4 +17,6 @@
                 throw new Exception("Deu erro: " . $e->getMessage());
             }
         }
+
+        
     }
